@@ -2,115 +2,12 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Todo</title>
-
-    <link rel="stylesheet" href="style.css" />
-
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
+    <title>todo-app</title>
   </head>
   <body>
-    <div class="page">
-      <div class="todo">
-        <header class="header">
-          <div>
-            <h1>Todo List</h1>
-            <p>Stay focused. Finish one task at a time.</p>
-          </div>
-
-          <div class="counter">
-            <span>4</span>
-            <small>tasks</small>
-          </div>
-        </header>
-
-        <main>
-          <article class="task completed">
-            <div class="left">
-              <div class="status done"></div>
-
-              <div>
-                <h3>Learn JSX</h3>
-
-                <div class="meta">
-                  <span class="tag react">React</span>
-
-                  <span>Today</span>
-                </div>
-              </div>
-            </div>
-
-            <div class="right">
-              <span class="priority high">High</span>
-            </div>
-          </article>
-
-          <article class="task">
-            <div class="left">
-              <div class="status"></div>
-
-              <div>
-                <h3>Read React Docs</h3>
-
-                <div class="meta">
-                  <span class="tag docs">Docs</span>
-
-                  <span>Tomorrow</span>
-                </div>
-              </div>
-            </div>
-
-            <div class="right">
-              <span class="priority medium">Medium</span>
-            </div>
-          </article>
-
-          <article class="task">
-            <div class="left">
-              <div class="status"></div>
-
-              <div>
-                <h3>Build Todo App</h3>
-
-                <div class="meta">
-                  <span class="tag frontend">Frontend</span>
-
-                  <span>Friday</span>
-                </div>
-              </div>
-            </div>
-
-            <div class="right">
-              <span class="priority high">High</span>
-            </div>
-          </article>
-
-          <article class="task completed">
-            <div class="left">
-              <div class="status done"></div>
-
-              <div>
-                <h3>Configure ESLint</h3>
-
-                <div class="meta">
-                  <span class="tag tooling">Tooling</span>
-
-                  <span>Yesterday</span>
-                </div>
-              </div>
-            </div>
-
-            <div class="right">
-              <span class="priority low">Low</span>
-            </div>
-          </article>
-        </main>
-      </div>
-    </div>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
