@@ -1,17 +1,14 @@
 import TodoItem from './TodoItem';
 
-
-function TodoList ({todos}) {
+function TodoList ({ tasks = [] }) { 
     return (
         <main>
-            {todos.map((todo) => (
+            {tasks.map((task) => (
                 <TodoItem 
-                key={todo.id} 
-                title={todo.title}
-                tag={todo.tag}
-                date={todo.date}
-                priority={todo.priority}
-                isCompleted={todo.isCompleted}
+                  key={task.id} 
+                  title={task.title}
+                  isDone={task.isDone}
+                  date={task.date}
                 />
             ))}
         </main>

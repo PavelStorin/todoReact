@@ -1,14 +1,23 @@
-function Header ({totalTask}) {
+import InputWithButton from "./InputWithButton";
+
+function Header ({totalTask, addTask, newTasksTitle, setNewTaskTitle}) {
     return (
         <header className="header">
-            <div>
-                <h1>Todo List</h1>
-                <p>Stay focused. Finish one task at a time.</p>
+            <div className="top">
+                <div>
+                    <h1>Todo List</h1>
+                    <p>Stay focused. Finish one task at a time.</p>
+                </div>
+                <div className="counter">
+                    <span>{totalTask}</span>
+                    <small>tasks</small>
+                </div>
             </div>
-            <div className="counter">
-                <span>{totalTask}</span>
-                <small>tasks</small>
-            </div>
+            <InputWithButton 
+                addTask={addTask} 
+                newTasksTitle={newTasksTitle} 
+                setNewTaskTitle={setNewTaskTitle} 
+            />
         </header>
     )
 }
