@@ -1,11 +1,4 @@
-export default function InputWithButton(props) {
-
-  const {
-    addTask,
-    newTasksTitle,
-    setNewTaskTitle
-  } = props
-
+export default function InputWithButton({addTask, newTasksTitle, setNewTaskTitle}) {
   const onSubmit = (e) => {
     e.preventDefault();
     addTask?.();
@@ -15,14 +8,14 @@ export default function InputWithButton(props) {
     <form className="form" onSubmit={onSubmit}>
       <input 
         type="text" 
-        placeholder="Новая задача..." 
+        placeholder="New task..." 
         value={newTasksTitle}
         onInput={(e) => setNewTaskTitle(e.target.value)}
       />
       <button 
         type="submit"
       >
-        Добавить
+        Add task
       </button>
     </form>
   );

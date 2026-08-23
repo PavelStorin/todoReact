@@ -51,7 +51,8 @@ body {
 .form {
     display: flex;
     gap: 12px;
-    width: 100%;      
+    width: 100%;    
+    margin-bottom: 20px;  
 }
 
 .form input {
@@ -262,12 +263,25 @@ h3{
 
     padding:8px 14px;
 
+    border: none;
+
     border-radius:999px;
 
     font-size:13px;
 
     font-weight:600;
 
+    margin-right: 20px;
+
+    transition: opacity 0.2s ease ;
+
+}
+.priority:hover {
+    opacity: 60%;
+}
+
+.priority:focus-visible {
+    outline: none;
 }
 
 .high{
@@ -316,4 +330,95 @@ h3{
 
     }
 
+}
+
+.right button {
+    padding: 10px 10px;
+    font-size: 12px;
+    font-weight: 600;
+    font-family: inherit;
+    color: white;
+    background: red;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.right button:hover {
+    background: rgb(192, 9, 9); 
+}
+
+.checkbox-custom {
+    cursor: pointer;
+}
+
+.checkbox-custom input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+}
+
+.checkbox-custom span {
+    width: 20px;
+    height: 20px;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+    display: inline-block;
+    position: relative;
+    vertical-align: middle;
+    margin-right: 10px;
+}
+
+.checkbox-custom input:checked + span {
+    background-color: green;
+    border-color: green;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.checkbox-custom input:checked + span::after {
+    content: "";
+    width: 5px;
+    height: 10px;
+    border: solid white;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+    margin-top: -2px; 
+}
+
+.filter-group {
+    display: flex;
+    gap: 8px;
+}
+
+.filter-label {
+    padding: 6px 14px;
+    background: #f1f5f9;
+    color: #64748b;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    transition: all 0.2s ease;
+}
+
+.filter-label input[type="radio"] {
+    display: none;
+}
+
+.filter-label.active {
+    background: #2563eb; 
+    color: #ffffff;
+    box-shadow: 0 2px 4px rgba(37, 99, 235, 0.2);
+}
+
+.filter-label:not(.active):hover {
+    background: #e2e8f0;
+    color: #334155;
 }

@@ -1,6 +1,7 @@
+import FilterButtons from "./FilterButtons";
 import InputWithButton from "./InputWithButton";
 
-function Header ({totalTask, addTask, newTasksTitle, setNewTaskTitle}) {
+function Header ({totalTask, addTask, newTasksTitle, setNewTaskTitle, currentFilter, onFilterChange}) {
     return (
         <header className="header">
             <div className="top">
@@ -17,6 +18,10 @@ function Header ({totalTask, addTask, newTasksTitle, setNewTaskTitle}) {
                 addTask={addTask} 
                 newTasksTitle={newTasksTitle} 
                 setNewTaskTitle={setNewTaskTitle} 
+            />
+             <FilterButtons 
+              currentFilter={currentFilter} 
+              onFilterChange={onFilterChange} 
             />
         </header>
     )
